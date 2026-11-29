@@ -7,7 +7,7 @@ import { ElMessage } from 'element-plus'
 
 const config = {
   baseURL: APIURL,
-  timeout: 10000,
+  timeout: 20000,
 }
 
 const request = axios.create(config)
